@@ -1,0 +1,79 @@
+# Python virtual environment
+.venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Streamlit local config
+.streamlit/
+
+# Local vector DB directories
+db_python_hf/
+db_javascript_hf/
+
+# Database files
+*.sqlite3
+*.db
+
+# MacOS files
+.DS_Store
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Sensitive environment files
+.env
+.env.*
+
+# Local secrets
+secrets.json
+credentials.json
